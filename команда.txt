@@ -1,0 +1,1 @@
+Scaffold-DbContext "server=localhost; user=root; password=root; database=shop" "Pomelo.EntityFrameworkCore.MySql" -Outputdir "Models" -force
